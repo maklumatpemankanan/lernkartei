@@ -1,0 +1,27 @@
+LERNKARTEI
+==========
+
+Voraussetzung: Python 3.7 oder neuer. Weitere Pakete sind nicht noetig,
+eine Internetverbindung auch nicht.
+
+START
+  Linux:    ./start.sh      (im Terminal, im entpackten Ordner)
+  Windows:  Doppelklick auf start.bat
+            Falls Python fehlt: https://www.python.org/downloads/
+            Beim Installieren "Add python.exe to PATH" ankreuzen.
+
+  Der Browser oeffnet sich von selbst, sonst http://127.0.0.1:8765 aufrufen.
+  Beenden: das Startfenster schliessen oder Strg+C.
+
+SO WIRD GELERNT
+  Jede Karte beginnt auf Stufe 1. Nach 2 richtigen Antworten in Folge steigt
+  sie eine Stufe auf und kommt seltener dran:
+    Stufe 1 sofort, 2 nach 1 Tag, 3 nach 3, 4 nach 9, 5 nach 29, 6 nach 90 Tagen.
+  Eine falsche Antwort setzt sie auf Stufe 1 zurueck.
+  Alle Werte lassen sich unter "Einstellungen" aendern.
+  "Frei ueben" fragt alle Karten ab, ohne die Stufen zu veraendern.
+
+DATEN SICHERN ODER UMZIEHEN
+  Alles steht in der Datei lernkartei.db (entsteht beim ersten Start).
+  Zum Sichern die App beenden und diese Datei kopieren. Sie funktioniert
+  unter Linux und Windows gleichermassen.

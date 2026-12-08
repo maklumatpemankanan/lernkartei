@@ -1,0 +1,4 @@
+# Persönliche Lerndaten nicht veröffentlichen
+*.db
+*.db-journal
+__pycache__/
